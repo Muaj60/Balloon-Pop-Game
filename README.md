@@ -2,8 +2,7 @@
 
 **Name:** Muaj  
 **Student ID:** 11230321449  
-**Course:** Computer Graphics Lab  
-**Lab Work:** 01 - Slope of a Line & Build Your Own Game  
+**Course:** Computer Graphics Lab    
 **Language:** Python 3
 
 ## About the Game
